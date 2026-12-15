@@ -1,0 +1,15 @@
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\SolidRefactoringLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\SolidRefactoringLab.AssemblyInfoInputs.cache
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\SolidRefactoringLab.AssemblyInfo.cs
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\SolidRefactoringLab.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\SolidRefactoringLab.sourcelink.json
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\bin\Debug\net10.0\SolidRefactoringLab.exe
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\bin\Debug\net10.0\SolidRefactoringLab.deps.json
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\bin\Debug\net10.0\SolidRefactoringLab.runtimeconfig.json
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\bin\Debug\net10.0\SolidRefactoringLab.dll
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\bin\Debug\net10.0\SolidRefactoringLab.pdb
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\SolidRefactoringLab.dll
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\refint\SolidRefactoringLab.dll
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\SolidRefactoringLab.pdb
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\SolidRefactoringLab.genruntimeconfig.cache
+C:\Users\1\Desktop\C prog\WebApplication1\GadgetInventory\SolidRefactoringLab\obj\Debug\net10.0\ref\SolidRefactoringLab.dll
